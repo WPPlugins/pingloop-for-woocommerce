@@ -1,0 +1,33 @@
+.pl-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background: rgba(0, 0, 0, .55);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.pl-overlay[hidden] { display: none; }
+.pl-dialog {
+	background: #fff;
+	width: 400px;
+	max-width: 92vw;
+	padding: 22px 24px;
+	border-radius: 8px;
+	box-shadow: 0 8px 30px rgba(0, 0, 0, .3);
+}
+.pl-dialog h2 { margin: 0 0 14px; }
+.pl-dialog label { display: block; font-weight: 600; margin-bottom: 4px; }
+.pl-dialog select,
+.pl-dialog input[type="text"],
+.pl-dialog input[type="url"] { width: 100%; }
+.pl-dialog .pl-methods label { display: inline-block; font-weight: 400; margin-right: 16px; }
+.pl-dialog .pl-prefix { font-family: Consolas, Menlo, monospace; font-size: 12px; color: #50575e; word-break: break-all; }
+.pl-dialog .pl-actions { text-align: right; margin-bottom: 0; }
+.pl-error { color: #b32d2e; min-height: 1.2em; }
+.pl-ok-text { color: #1e7e34; }
+#pl-resend-result { word-break: break-word; }
+.pl-dialog .pl-when { border-top: 1px solid #dcdcde; margin-top: 12px; padding-top: 12px; }
+.pl-dialog .pl-when strong { display: block; margin-bottom: 6px; }
+.pl-dialog .pl-when .pl-when-opt { display: inline-block; font-weight: 400; margin: 0 14px 6px 0; }
+.pl-dialog .pl-when .pl-when-custom { margin-top: 6px; }
